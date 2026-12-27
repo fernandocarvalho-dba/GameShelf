@@ -1,0 +1,9 @@
+<UserControl x:Class="SteamSlideshow.SlideshowBackgroundControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Focusable="False">
+    <Grid ClipToBounds="True">
+        <Image x:Name="ImageA" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center" />
+        <Image x:Name="ImageB" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center" Opacity="0" />
+    </Grid>
+</UserControl>

@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+*.user
+dist/
+
+# widget data in portable mode (personal library, shortcuts and settings)
+data/
+library.json
+custom.json
+settings.json

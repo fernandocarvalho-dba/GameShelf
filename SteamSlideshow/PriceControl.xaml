@@ -1,0 +1,9 @@
+<UserControl x:Class="SteamSlideshow.PriceControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Focusable="False">
+    <!-- Foreground/FontSize left unset so the host ContentControl (theme) drives them. -->
+    <TextBlock x:Name="PriceText"
+               TextWrapping="Wrap"
+               VerticalAlignment="Center" />
+</UserControl>
